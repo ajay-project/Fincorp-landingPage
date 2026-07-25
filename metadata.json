@@ -1,0 +1,6 @@
+{
+  "name": "FinCorp Enterprise",
+  "description": "Secure bank-grade loan management, collateral tracking, and cash-flow analytics dashboard for institutional lending.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
